@@ -376,6 +376,7 @@ In the paper, we organize memory into construction, management, and access. Sinc
 
 #####  Selective Invocation
 
+* (2026-01) [Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503) ![EACL 2026](https://img.shields.io/badge/EACL%202026-blue) [![Star](https://img.shields.io/github/stars/apple/ml-over-searching.svg?style=social&label=Star)](https://github.com/apple/ml-over-searching)
 * (2025-09) [TableMind: An Autonomous Programmatic Agent for Tool-Augmented Table Reasoning](https://arxiv.org/abs/2509.06278) ![WSDM 2026](https://img.shields.io/badge/WSDM%202026-blue) [![Star](https://img.shields.io/github/stars/lennendd/TableMind.svg?style=social&label=Star)](https://github.com/lennendd/TableMind)
 * (2025-05) [Tool-Star: Empowering LLM-Brained Multi-Tool Reasoner via Reinforcement Learning](https://arxiv.org/abs/2505.16410) [![Star](https://img.shields.io/github/stars/RUC-NLPIR/Tool-Star.svg?style=social&label=Star)](https://github.com/RUC-NLPIR/Tool-Star)
 * (2025-02) [SMART: Self-Aware Agent for Tool Overuse Mitigation](https://arxiv.org/abs/2502.11435) ![ACL 2025 Findings](https://img.shields.io/badge/ACL%202025%20Findings-blue) [![Star](https://img.shields.io/github/stars/qiancheng0/Open-SMARTAgent.svg?style=social&label=Star)](https://github.com/qiancheng0/Open-SMARTAgent)
