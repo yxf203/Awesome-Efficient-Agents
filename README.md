@@ -230,6 +230,7 @@ In the paper, we organize memory into construction, management, and access. Sinc
 * (2026-09) [CoSkill: Joint Reinforcement Learning of Reasoning and Meta-Skill Agents for Hierarchical Skill Evolution](https://arxiv.org/abs/2609.04865) [![Star](https://img.shields.io/github/stars/jinyuan-cookie/CoSkill.svg?style=social&label=Star)](https://github.com/jinyuan-cookie/CoSkill)
 * (2026-08) [When Not to Imitate: Boundary-Aware Skill Memory for Reliable Tool-Use LLM Agents](https://arxiv.org/abs/2608.22339)
 * (2026-08) [KV-Skill: Forging Expertise in the Model's Native Language](https://arxiv.org/abs/2608.05475) [![Star](https://img.shields.io/github/stars/shawnzhg/KV-Skill.svg?style=social&label=Star)](https://github.com/shawnzhg/KV-Skill)
+* (2026-07) [SKILL-KD: Contrastive Skill Distillation for LLM Agents](https://arxiv.org/abs/2607.28048)
 * (2026-05) [SkillLens: Adaptive Multi-Granularity Skill Reuse for Cost-Efficient LLM Agents](https://arxiv.org/abs/2605.08386)
 * (2026-05) [SkillOS: Learning Skill Curation for Self-Evolving Agents](https://arxiv.org/abs/2605.06614)
 * (2026-04) [Graph-of-Skills: Dependency-Aware Structural Retrieval for Massive Agent Skills](https://arxiv.org/abs/2604.05333) [![Star](https://img.shields.io/github/stars/davidliuk/graph-of-skills.svg?style=social&label=Star)](https://github.com/davidliuk/graph-of-skills)
