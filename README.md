@@ -461,6 +461,7 @@ In the paper, we organize memory into construction, management, and access. Sinc
 #####  Policy Optimization
 
 * (2026-10) [LAGEN: Are Vision-Language Agents Latency Aware?](https://ragen-ai.github.io/lagen/assets/paper.pdf) ![Multimodal](https://img.shields.io/badge/Multimodal-9B8CFF?style=flat) [![Website](https://img.shields.io/badge/Website-Project-green)](https://ragen-ai.github.io/lagen/) [![Star](https://img.shields.io/github/stars/mll-lab-nu/latency-aware-agents.svg?style=social&label=Star)](https://github.com/mll-lab-nu/latency-aware-agents)
+* (2026-10) [Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents](https://arxiv.org/abs/2610.01892) ![ICLR 2027](https://img.shields.io/badge/ICLR%202027-blue) ![Multimodal](https://img.shields.io/badge/Multimodal-9B8CFF?style=flat) [![Website](https://img.shields.io/badge/Website-Project-green)](https://zfy0314.github.io/ssr-webpage/) [![Star](https://img.shields.io/github/stars/zfy0314/ssr-unofficial.svg?style=social)](https://github.com/zfy0314/ssr-unofficial)
 * (2026-01) [WebAnchor: Anchoring Agent Planning to Stabilize Long-Horizon Web Reasoning](https://arxiv.org/abs/2601.03164) 
 * (2025-09) [Planner-R1: Reward Shaping Enables Efficient Agentic RL with Smaller LLMs](https://arxiv.org/abs/2509.25779)
 * (2025-08) [Encouraging Good Processes Without the Need for Good Answers: Reinforcement Learning for LLM Agent Planning](https://arxiv.org/abs/2508.19598) ![EMNLP 2025 Industry](https://img.shields.io/badge/EMNLP%202025%20Industry-blue)
