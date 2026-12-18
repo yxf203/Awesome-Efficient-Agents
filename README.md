@@ -90,6 +90,7 @@ We provide a curated paper list to help readers quickly locate representative wo
           <ul>
             <li><a href="#topological-efficiency">Topological Efficiency and Sparsification</a></li>
             <li><a href="#protocol-and-context-optimization">Protocol and Context Optimization</a></li>
+            <li><a href="#model-allocation-and-routing">Model Allocation and Routing</a></li>
             <li><a href="#distilling-coordination-into-planning">Distilling Coordination into Planning</a></li>
           </ul>
         </li>
@@ -123,15 +124,20 @@ In the paper, we organize memory into construction, management, and access. Sinc
 #####  Latent Memory
 
 * (2026-09) [ActKV: Efficient LLM Agents through Action-Guided KV Cache Management](https://arxiv.org/abs/2609.31395)
-* (2026-09) [RPMem: Learning Long-Term Recurrent Parametric Memory Across Sessions for LLM Agents](https://arxiv.org/abs/2609.23466)
 * (2026-01) [FlashMem: Distilling Intrinsic Latent Memory via Computation Reuse](https://arxiv.org/abs/2601.05505) 
 * (2025-09) [MemGen: Weaving Generative Latent Memory for Self-Evolving Agents](https://arxiv.org/abs/2509.24704) [![Star](https://img.shields.io/github/stars/KANABOON1/MemGen.svg?style=social&label=Star)](https://github.com/KANABOON1/MemGen)
-* (2025-02) [M+: Extending MemoryLLM with Scalable Long-Term Memory](https://arxiv.org/abs/2502.00592) [![ICML 2025](https://img.shields.io/badge/ICML%202025-blue)](https://openreview.net/forum?id=OcqbkROe8J) [![Star](https://img.shields.io/github/stars/wangyu-ustc/MemoryLLM.svg?style=social&label=Star)](https://github.com/wangyu-ustc/MemoryLLM)
-* (2025-01) [Titans: Learning to Memorize at Test Time](https://arxiv.org/abs/2501.00663)
 * (2024-09) [MemoRAG: Boosting Long Context Processing with Global Memory-Enhanced Retrieval Augmentation](https://arxiv.org/abs/2409.05591) [![TheWebConf 2025](https://img.shields.io/badge/TheWebConf%202025-blue)](https://dl.acm.org/doi/abs/10.1145/3696410.3714805) [![Star](https://img.shields.io/github/stars/qhjqhj00/MemoRAG.svg?style=social&label=Star)](https://github.com/qhjqhj00/MemoRAG)
 * (2024-07) [$\text{Memory}^3$: Language Modeling with Explicit Memory](https://arxiv.org/abs/2407.01178)
-* (2024-02) [MEMORYLLM: Towards Self-Updatable Large Language Models](https://arxiv.org/abs/2402.04624) [![ICML 2024](https://img.shields.io/badge/ICML%202024-blue)](https://proceedings.mlr.press/v235/wang24s.html) [![Star](https://img.shields.io/github/stars/wangyu-ustc/MemoryLLM.svg?style=social&label=Star)](https://github.com/wangyu-ustc/MemoryLLM)
 * (2024-01) [Long Context Compression with Activation Beacon](https://arxiv.org/abs/2401.03462) [![ICLR 2025](https://img.shields.io/badge/ICLR%202025-blue)](https://openreview.net/forum?id=1eQT9OzfNQ) [![Star](https://img.shields.io/github/stars/FlagOpen/FlagEmbedding.svg?style=social&label=Star)](https://github.com/FlagOpen/FlagEmbedding)
+
+<a name="parametric-memory"></a>
+
+#####  Parametric Memory
+
+* (2026-09) [RPMem: Learning Long-Term Recurrent Parametric Memory Across Sessions for LLM Agents](https://arxiv.org/abs/2609.23466)
+* (2025-02) [M+: Extending MemoryLLM with Scalable Long-Term Memory](https://arxiv.org/abs/2502.00592) [![ICML 2025](https://img.shields.io/badge/ICML%202025-blue)](https://openreview.net/forum?id=OcqbkROe8J) [![Star](https://img.shields.io/github/stars/wangyu-ustc/MemoryLLM.svg?style=social&label=Star)](https://github.com/wangyu-ustc/MemoryLLM)
+* (2025-01) [Titans: Learning to Memorize at Test Time](https://arxiv.org/abs/2501.00663)
+* (2024-02) [MEMORYLLM: Towards Self-Updatable Large Language Models](https://arxiv.org/abs/2402.04624) [![ICML 2024](https://img.shields.io/badge/ICML%202024-blue)](https://proceedings.mlr.press/v235/wang24s.html) [![Star](https://img.shields.io/github/stars/wangyu-ustc/MemoryLLM.svg?style=social&label=Star)](https://github.com/wangyu-ustc/MemoryLLM)
 
 <a name="textual-memory"></a>
 
@@ -409,7 +415,7 @@ In the paper, we organize memory into construction, management, and access. Sinc
 <a name="planning"></a>
 ### 🧩Planning
 
-![planning](assets/planning.png)
+![Single-agent planning and multi-agent coordination, including model allocation and routing](assets/planning.png)
 
 <a name="single-agent-planning-efficiency"></a>
 #### Single-Agent Planning Efficiency
@@ -422,16 +428,19 @@ In the paper, we organize memory into construction, management, and access. Sinc
 * (2026-10) [Harnessing LLMs as Agents: What Does It Cost?](https://arxiv.org/abs/2610.02488)
 * (2026-09) [Act More, Decide Less: Skill-Guided Adaptive Action Chunking for Long-Horizon LLM Agents](https://arxiv.org/abs/2609.02042)
 * (2026-09) [AgentRouter: Heterogeneous Model Routing for Cost-Optimal Multi-Step Agentic Workflows](https://arxiv.org/abs/2609.22951)
+* (2026-07) [MTRouter: Cost-Aware Multi-Turn LLM Routing with History–Model Joint Embeddings](https://aclanthology.org/2026.acl-long.2045/) ![ACL 2026](https://img.shields.io/badge/ACL%202026-blue)
+* (2026-06) [SWE-Router: Routing in Multi-turn Agentic Software Engineering Tasks](https://arxiv.org/abs/2607.00053)
 * (2026-06) [Steer, Don't Solve: Training Small Critic Models for Large Code Agents](https://arxiv.org/abs/2606.21811) [![Star](https://img.shields.io/github/stars/shubhamrgandhi/critic-training.svg?style=social&label=Star)](https://github.com/shubhamrgandhi/critic-training)
 * (2026-06) [BAGEN: Are LLM Agents Budget-Aware?](https://arxiv.org/abs/2606.00198) [![Website](https://img.shields.io/badge/Website-Project-green)](https://ragen-ai.github.io/bagen/) [![Star](https://img.shields.io/github/stars/mll-lab-nu/BAGEN.svg?style=social&label=Star)](https://github.com/mll-lab-nu/BAGEN)
 * (2026-06) [JoyAI-VL-Interaction: Real-Time Vision-Language Interaction Intelligence](https://arxiv.org/abs/2606.14777) ![Multimodal](https://img.shields.io/badge/Multimodal-9B8CFF?style=flat) [![Star](https://img.shields.io/github/stars/jd-opensource/JoyAI-VL-Interaction.svg?style=social&label=Star)](https://github.com/jd-opensource/JoyAI-VL-Interaction)
+* (2026-04) [Step-level Optimization for Efficient Computer-use Agents](https://arxiv.org/abs/2604.27151)
 * (2026-03) [Ares: Adaptive Reasoning Effort Selection for Efficient LLM Agents](https://arxiv.org/abs/2603.07915) 
 * (2026-03) [SpecEyes: Accelerating Agentic Multimodal LLMs via Speculative Perception and Planning](https://arxiv.org/abs/2603.23483) [![Star](https://img.shields.io/github/stars/MAC-AutoML/SpecEyes.svg?style=social&label=Star)](https://github.com/MAC-AutoML/SpecEyes) ![Multimodal](https://img.shields.io/badge/Multimodal-9B8CFF?style=flat)
+* (2026-02) [Budget-Aware Agentic Routing via Boundary-Guided Training](https://arxiv.org/abs/2602.21227)
 * (2026-02) [Think Fast and Slow: Step-Level Cognitive Depth Adaptation for LLM Agents ](https://arxiv.org/abs/2602.12662)  [![Star](https://img.shields.io/github/stars/rhyang2021/CogRouter.svg?style=social)](https://github.com/rhyang2021/CogRouter)
 * (2025-11) [Budget-Aware Tool-Use Enables Effective Agent Scaling](https://arxiv.org/abs/2511.17006)
 * (2025-09) [Learning When to Plan: Efficiently Allocating Test-Time Compute for LLM Agents](https://arxiv.org/abs/2509.03581) 
 * (2025-06) [Query-Level Uncertainty in Large Language Models](https://arxiv.org/abs/2506.09669)  [![Star](https://img.shields.io/github/stars/tigerchen52/query_level_uncertainty.svg?style=social&label=Star)](https://github.com/tigerchen52/query_level_uncertainty)
-* (2023-12) [ReST meets ReAct: Self-Improvement for Multi-Step Reasoning LLM Agent](https://arxiv.org/abs/2312.10003) ![ICLR 2024 Workshop](https://img.shields.io/badge/ICLR%202024%20Workshop-blue) 
 * (2023-05) [SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks](https://arxiv.org/abs/2305.17390) ![NeurIPS](https://img.shields.io/badge/NeurIPS%202023%20spotlight-blue) [![Website](https://img.shields.io/badge/Website-Project-green)](https://swiftsage.github.io/)  [![Star](https://img.shields.io/github/stars/SwiftSage/SwiftSage.svg?style=social&label=Star)](https://github.com/SwiftSage/SwiftSage)
 * (2023-03) [Reflexion: Language Agents with Verbal Reinforcement Learning](https://arxiv.org/abs/2303.11366) ![NeurIPS](https://img.shields.io/badge/NeurIPS%202023-blue) [![Star](https://img.shields.io/github/stars/noahshinn/reflexion.svg?style=social&label=Star)](https://github.com/noahshinn/reflexion)
 
@@ -453,8 +462,6 @@ In the paper, we organize memory into construction, management, and access. Sinc
 * (2026-01) [Beyond Entangled Planning: Task-Decoupled Planning for Long-Horizon Agents](https://arxiv.org/abs/2601.07577) 
 * (2025-12) [Video-Browser: Towards Agentic Open-web Video Browsing](https://arxiv.org/abs/2512.23044)  [![Star](https://img.shields.io/github/stars/chrisx599/Video-Browser.svg?style=social&label=Star)](https://github.com/chrisx599/Video-Browser) ![Multimodal](https://img.shields.io/badge/Multimodal-9B8CFF?style=flat)
 * (2025-05) [Alita: Generalist Agent Enabling Scalable Agentic Reasoning with Minimal Predefinition and Maximal Self-Evolution](https://arxiv.org/abs/2505.20286)  [![Star](https://img.shields.io/github/stars/CharlesQ9/Alita.svg?style=social&label=Star)](https://github.com/CharlesQ9/Alita)
-* (2025-03) [ReSo: A Reward-driven Self-organizing LLM-based Multi-Agent System for Reasoning Tasks](https://arxiv.org/abs/2503.02390) ![EMNLP 2025](https://img.shields.io/badge/EMNLP%202025-blue) [![Star](https://img.shields.io/github/stars/hengzzzhou/ReSo.svg?style=social&label=Star)](https://github.com/hengzzzhou/ReSo)
-* (2024-11) [BudgetMLAgent: A Cost-Effective LLM Multi-Agent system for Automating Machine Learning Tasks](https://arxiv.org/abs/2411.07464) ![AIMLSystems 2024](https://img.shields.io/badge/AIMLSystems%202024-blue)
 * (2024-02) [AutoGPT+P: Affordance-based Task Planning with Large Language Models](https://arxiv.org/abs/2402.10778) [![Star](https://img.shields.io/gitlab/stars/874?gitlab_url=https%3A%2F%2Fgit.h2t.iar.kit.edu&style=social&label=Star)](https://git.h2t.iar.kit.edu/birr/autogpt-p-standalone)
 * (2023-05) [ReWOO: Decoupling Reasoning from Observations for Efficient Augmented Language Models](https://arxiv.org/abs/2305.18323)  [![Star](https://img.shields.io/github/stars/billxbf/ReWOO.svg?style=social&label=Star)](https://github.com/billxbf/ReWOO)
 * (2023-03) [HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face](https://arxiv.org/abs/2303.17580) ![NeurIPS 2023](https://img.shields.io/badge/NeurIPS%202023-blue) [![Star](https://img.shields.io/github/stars/microsoft/JARVIS.svg?style=social&label=Star)](https://github.com/microsoft/JARVIS)
@@ -470,6 +477,7 @@ In the paper, we organize memory into construction, management, and access. Sinc
 * (2025-05) [Planning without Search: Refining Frontier LLMs with Offline Goal-Conditioned RL](https://arxiv.org/abs/2505.18098) ![NeurIPS 2025](https://img.shields.io/badge/NeurIPS%202025-blue) [![Website](https://img.shields.io/badge/Website-Project-green)](https://jxihong.github.io/pnlc_website/)
 * (2025-02) [QLASS: Boosting Language Agent Inference via Q-Guided Stepwise Search](https://arxiv.org/abs/2502.02584) ![ICML 2025](https://img.shields.io/badge/ICML%202025-blue) [![Star](https://img.shields.io/github/stars/Rafa-zy/QLASS.svg?style=social&label=Star)](https://github.com/Rafa-zy/QLASS)
 * (2024-03) [Trial and Error: Exploration-Based Trajectory Optimization for LLM Agents](https://arxiv.org/abs/2403.02502) ![ACL 2024](https://img.shields.io/badge/ACL%202024-blue) [![Star](https://img.shields.io/github/stars/Yifan-Song793/ETO.svg?style=social&label=Star)](https://github.com/Yifan-Song793/ETO)
+* (2023-12) [ReST meets ReAct: Self-Improvement for Multi-Step Reasoning LLM Agent](https://arxiv.org/abs/2312.10003) ![ICLR 2024 Workshop](https://img.shields.io/badge/ICLR%202024%20Workshop-blue)
 
 
 <a name="architectural-synergy-with-memory-and-tools"></a>
@@ -518,6 +526,16 @@ In the paper, we organize memory into construction, management, and access. Sinc
 * (2025-07) [CodeAgents: A Token-Efficient Framework for Codified Multi-Agent Reasoning in LLMs](https://arxiv.org/abs/2507.03254)  [![Code](https://img.shields.io/badge/Code-Anonymous-lightgrey?style=social&logo=github&logoColor=black)](https://anonymous.4open.science/r/CodifyingAgent-5A86)
 * (2024-05) [Smurfs: Multi-Agent System using Context-Efficient DFSDT for Tool Planning](https://arxiv.org/abs/2405.05955) ![NAACL 2025](https://img.shields.io/badge/NAACL%202025-blue) [![Star](https://img.shields.io/github/stars/FreedomIntelligence/Smurfs.svg?style=social&label=Star)](https://github.com/FreedomIntelligence/Smurfs)
 
+<a name="model-allocation-and-routing"></a>
+
+#####  Model Allocation and Routing
+
+Teams can assign models to roles in advance or choose which agent and model should handle each step.
+
+* (2026-07) [EvoRoute: Experience-Driven Self-Routing LLM Agent Systems](https://aclanthology.org/2026.acl-long.1771/) ![ACL 2026](https://img.shields.io/badge/ACL%202026-blue)
+* (2025-03) [ReSo: A Reward-driven Self-organizing LLM-based Multi-Agent System for Reasoning Tasks](https://arxiv.org/abs/2503.02390) ![EMNLP 2025](https://img.shields.io/badge/EMNLP%202025-blue) [![Star](https://img.shields.io/github/stars/hengzzzhou/ReSo.svg?style=social&label=Star)](https://github.com/hengzzzhou/ReSo)
+* (2024-11) [BudgetMLAgent: A Cost-Effective LLM Multi-Agent system for Automating Machine Learning Tasks](https://arxiv.org/abs/2411.07464) ![AIMLSystems 2024](https://img.shields.io/badge/AIMLSystems%202024-blue)
+
 <a name="distilling-coordination-into-planning"></a>
 
 #####  Distilling Coordination into Planning
@@ -536,6 +554,8 @@ Given that our work mainly focuses on efficiency, which is rooted in effectivene
 
 #### Memory Survey
 
+* (2026-10) [Learning to Remember: Advances in Memory Mechanisms for Large Language Models](https://arxiv.org/abs/2610.35089)
+* (2026-07) [Dynamic Agent Skills: A Lifecycle Survey and Taxonomy of Evolving Skill Libraries](https://arxiv.org/abs/2607.10113)
 * (2026-01) [Survey on AI Memory: Theories, Taxonomies, Evaluations, and Emerging Trends](https://baijia.online/homepage/survey/Survey%20on%20AI%20Memory.pdf) [![Star](https://img.shields.io/github/stars/BAI-LAB/Survey-on-AI-Memory.svg?style=social&label=Star)](https://github.com/BAI-LAB/Survey-on-AI-Memory)
 * (2025-12)  [Memory in the Age of AI Agents](https://arxiv.org/abs/2512.13564) [![Star](https://img.shields.io/github/stars/Shichun-Liu/Agent-Memory-Paper-List.svg?style=social&label=Star)](https://github.com/Shichun-Liu/Agent-Memory-Paper-List)
 * (2025-05)  [Rethinking Memory in AI: Taxonomy, Operations, Topics, and Future Directions](https://arxiv.org/abs/2505.00675v2) [![Star](https://img.shields.io/github/stars/Elvin-Yiming-Du/Survey_Memory_in_AI.svg?style=social&label=Star)](https://github.com/Elvin-Yiming-Du/Survey_Memory_in_AI)
@@ -546,6 +566,8 @@ Given that our work mainly focuses on efficiency, which is rooted in effectivene
 
 #### Tool Use Survey
 
+* (2026-10) [The evolution of tool use in LLM agents: from single-tool call to multi-tool orchestration](https://link.springer.com/article/10.1007/s10462-026-11700-9)
+* (2026-05) [Tool and Agent Selection for Large Language Model Agents in Production: A Survey](https://doi.org/10.1109/CAI68641.2026.11536377) ![IEEE CAI 2026](https://img.shields.io/badge/IEEE%20CAI%202026-blue)
 * (2025-06) [LLM-Based Agents for Tool Learning: A Survey](https://link.springer.com/article/10.1007/s41019-025-00296-9)
 * (2024-05) [Tool Learning with Large Language Models: A Survey](https://arxiv.org/abs/2405.17935) [![Star](https://img.shields.io/github/stars/quchangle1/LLM-Tool-Survey.svg?style=social&label=Star)](https://github.com/quchangle1/LLM-Tool-Survey)
 
@@ -553,6 +575,9 @@ Given that our work mainly focuses on efficiency, which is rooted in effectivene
 
 #### Planning and Reasoning Survey
 
+* (2026-12) [A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement](https://arxiv.org/abs/2612.05702)
+* (2026-03) [From Static Templates to Dynamic Runtime Graphs: A Survey of Workflow Optimization for LLM Agents](https://arxiv.org/abs/2603.22386)
+* (2026-01) [A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents](https://arxiv.org/abs/2601.12538) ![TMLR](https://img.shields.io/badge/TMLR-blue) [![Star](https://img.shields.io/github/stars/weitianxin/Awesome-Agentic-Reasoning.svg?style=social&label=Star)](https://github.com/weitianxin/Awesome-Agentic-Reasoning)
 * (2025-08) [LLM-based Agentic Reasoning Frameworks: A Survey from Methods to Scenarios](https://arxiv.org/abs/2508.17692)
 * (2025-02) [PlanGenLLMs: A Modern Survey of LLM Planning Capabilities](https://arxiv.org/abs/2502.11221) ![ACL](https://img.shields.io/badge/ACL%202025-blue)  [![Star](https://img.shields.io/github/stars/wll199566/Awesome-LLM-Planning-Capability.svg?style=social&label=Star)](https://github.com/wll199566/Awesome-LLM-Planning-Capability)
 * (2024-02) [Understanding the planning of LLM agents: A survey](https://arxiv.org/abs/2402.02716)
