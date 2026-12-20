@@ -166,6 +166,7 @@ In the paper, we organize memory into construction, management, and access. Sinc
 
 #####  Item-based Memory
 
+* (2026-12) [EviLoom: Query-Time Evidence Weaving from Multimodal Memory](https://arxiv.org/abs/2612.26268) ![Multimodal](https://img.shields.io/badge/Multimodal-9B8CFF?style=flat) [![Star](https://img.shields.io/github/stars/Danielxu0208/EviLoom.svg?style=social&label=Star)](https://github.com/Danielxu0208/EviLoom)
 * (2026-10) [MemPilot: Orchestrating On-Demand Multimodal Memory Curation for LLM Agents](https://arxiv.org/abs/2610.06830) ![Multimodal](https://img.shields.io/badge/Multimodal-9B8CFF?style=flat) [![Star](https://img.shields.io/github/stars/ViktorAxelsen/MemPilot.svg?style=social&label=Star)](https://github.com/ViktorAxelsen/MemPilot)
 * (2026-09) [JustMem: Just-Enough Memory Access for Long-Term Conversations](https://arxiv.org/abs/2609.19877)
 * (2026-08) [LycheeMemory V2: Efficient Long-Term Memory for LLM Agents via Semantic Segment-Level Consolidation](https://arxiv.org/abs/2608.12990)
