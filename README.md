@@ -470,7 +470,9 @@ In the paper, we organize memory into construction, management, and access. Sinc
 
 #####  Policy Optimization
 
+* (2026-10) [JevSpawn: Adaptive Agentic Inference through Compositional Action Spaces](https://arxiv.org/abs/2610.00437) [![Star](https://img.shields.io/github/stars/Hoyant-Su/JevSpawn.svg?style=social&label=Star)](https://github.com/Hoyant-Su/JevSpawn)
 * (2026-10) [LAGEN: Are Vision-Language Agents Latency Aware?](https://ragen-ai.github.io/lagen/assets/paper.pdf) ![Multimodal](https://img.shields.io/badge/Multimodal-9B8CFF?style=flat) [![Website](https://img.shields.io/badge/Website-Project-green)](https://ragen-ai.github.io/lagen/) [![Star](https://img.shields.io/github/stars/mll-lab-nu/latency-aware-agents.svg?style=social&label=Star)](https://github.com/mll-lab-nu/latency-aware-agents)
+* (2026-05) [Learning CLI Agents with Structured Action Credit under Selective Observation](https://arxiv.org/abs/2605.08013) ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS%202026-blue) [![Star](https://img.shields.io/github/stars/Hoyant-Su/Agentic-RL-A3.svg?style=social&label=Star)](https://github.com/Hoyant-Su/Agentic-RL-A3)
 * (2026-01) [WebAnchor: Anchoring Agent Planning to Stabilize Long-Horizon Web Reasoning](https://arxiv.org/abs/2601.03164) 
 * (2025-09) [Planner-R1: Reward Shaping Enables Efficient Agentic RL with Smaller LLMs](https://arxiv.org/abs/2509.25779)
 * (2025-08) [Encouraging Good Processes Without the Need for Good Answers: Reinforcement Learning for LLM Agent Planning](https://arxiv.org/abs/2508.19598) ![EMNLP 2025 Industry](https://img.shields.io/badge/EMNLP%202025%20Industry-blue)
