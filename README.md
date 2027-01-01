@@ -282,6 +282,7 @@ In the paper, we organize memory into construction, management, and access. Sinc
 
 #####  Mixed Memory
 
+* (2026-11) [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439)
 * (2026-09) [CoMem: Collective-Individual Memory Synergy for Evolutionary Multi-Agent Systems](https://arxiv.org/abs/2609.15009)
 * (2025-10) [LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems for Workflow Automation](https://arxiv.org/abs/2510.04851) ![AAMAS 2026](https://img.shields.io/badge/AAMAS%202026%20Extended%20Abstract-blue)
 * (2025-05) [Collaborative Memory: Multi-User Memory Sharing in LLM Agents with Dynamic Access Control](https://arxiv.org/abs/2505.18279)
